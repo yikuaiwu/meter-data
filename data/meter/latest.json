@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T17:00:48+08:00",
+  "generated_at": "2026-12-09T18:00:51+08:00",
   "source": "client_device_info",
   "devices": {
     "YM01264Q9CEE": {
       "sn": "YM01264Q9CEE",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
-      "read_time": "2026-12-09T16:35:00+08:00",
-      "read_time_text": "12月09日 16:35",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
+      "read_time": "2026-12-09T17:47:00+08:00",
+      "read_time_text": "12月09日 17:47",
       "raw": {
         "id": 10283342,
         "sn": "YM01264Q9CEE",
-        "totalValue": 430.54,
-        "surplusValue": 89.46,
+        "totalValue": 432.74,
+        "surplusValue": 87.26,
         "unitPrice": 0.5,
         "slave_count": null,
         "is_ct": false,
@@ -34,7 +34,7 @@
         "stateOf": false,
         "ifnError": false,
         "switchStatus": 1,
-        "read_time": "12月09日 16:35",
+        "read_time": "12月09日 17:47",
         "pay_limit": 5.0,
         "dev_type": "YM-M8-BCE-01",
         "dev_name_format": "4G双模三相预付费多功能导轨表",
@@ -56,27 +56,27 @@
         "room_id": null,
         "multi_fun_abc_info": {
           "0": {
-            "power": 1775.0,
-            "reactive_power": 47.0,
-            "reactive_total_value": 0.0
+            "power": 1794.0,
+            "reactive_power": 24.0,
+            "reactive_total_value": null
           },
           "1": {
-            "voltage": 210.0,
-            "current": 5.18,
+            "voltage": 217.0,
+            "current": 4.255,
             "frequency": 50.0,
-            "pf": 0.75
+            "pf": 0.76
           },
           "2": {
-            "voltage": 219.0,
-            "current": 4.869,
+            "voltage": 217.0,
+            "current": 4.452,
             "frequency": 50.0,
-            "pf": 0.73
+            "pf": 0.76
           },
           "3": {
-            "voltage": 212.0,
-            "current": 1.833,
+            "voltage": 217.0,
+            "current": 3.104,
             "frequency": 50.0,
-            "pf": 0.42
+            "pf": 0.5
           }
         },
         "multi_fun_info": null,
@@ -105,14 +105,14 @@
     },
     "YM01264Q9CF7": {
       "sn": "YM01264Q9CF7",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
-      "read_time": "2026-12-09T16:35:00+08:00",
-      "read_time_text": "12月09日 16:35",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
+      "read_time": "2026-12-09T17:47:00+08:00",
+      "read_time_text": "12月09日 17:47",
       "raw": {
         "id": 10283348,
         "sn": "YM01264Q9CF7",
-        "totalValue": 454.36,
-        "surplusValue": 65.64,
+        "totalValue": 456.73,
+        "surplusValue": 63.27,
         "unitPrice": 0.5,
         "slave_count": null,
         "is_ct": false,
@@ -134,7 +134,7 @@
         "stateOf": false,
         "ifnError": false,
         "switchStatus": 1,
-        "read_time": "12月09日 16:35",
+        "read_time": "12月09日 17:47",
         "pay_limit": 5.0,
         "dev_type": "YM-M8-BCE-01",
         "dev_name_format": "4G双模三相预付费多功能导轨表",
@@ -156,27 +156,27 @@
         "room_id": null,
         "multi_fun_abc_info": {
           "0": {
-            "power": 1925.0,
-            "reactive_power": 54.0,
-            "reactive_total_value": 0.0
+            "power": 1936.0,
+            "reactive_power": 29.0,
+            "reactive_total_value": null
           },
           "1": {
-            "voltage": 210.0,
-            "current": 5.798,
+            "voltage": 217.0,
+            "current": 4.594,
             "frequency": 50.0,
-            "pf": 0.75
+            "pf": 0.77
           },
           "2": {
-            "voltage": 220.0,
-            "current": 5.405,
+            "voltage": 217.0,
+            "current": 4.8,
             "frequency": 50.0,
-            "pf": 0.7
+            "pf": 0.76
           },
           "3": {
-            "voltage": 212.0,
-            "current": 1.633,
+            "voltage": 217.0,
+            "current": 3.191,
             "frequency": 50.0,
-            "pf": 0.48
+            "pf": 0.52
           }
         },
         "multi_fun_info": null,
@@ -205,7 +205,7 @@
     },
     "YM03264Q9AFD": {
       "sn": "YM03264Q9AFD",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
       "read_time": "2026-12-08T09:24:00+08:00",
       "read_time_text": "12月08日 09:24",
       "raw": {
@@ -288,14 +288,14 @@
     },
     "YM0A269H38E0": {
       "sn": "YM0A269H38E0",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
-      "read_time": "2026-12-09T16:29:00+08:00",
-      "read_time_text": "12月09日 16:29",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
+      "read_time": "2026-12-09T17:42:00+08:00",
+      "read_time_text": "12月09日 17:42",
       "raw": {
         "id": 10220999,
         "sn": "YM0A269H38E0",
-        "totalValue": 102.91,
-        "surplusValue": 141.53,
+        "totalValue": 103.05,
+        "surplusValue": 141.39,
         "unitPrice": 0.5,
         "slave_count": null,
         "is_ct": false,
@@ -317,7 +317,7 @@
         "stateOf": false,
         "ifnError": false,
         "switchStatus": 1,
-        "read_time": "12月09日 16:29",
+        "read_time": "12月09日 17:42",
         "pay_limit": 5.0,
         "dev_type": "YM-M7-BCE-01",
         "dev_name_format": "4G双模预付费单相多功能导轨表",
@@ -339,11 +339,11 @@
         "room_id": null,
         "multi_fun_abc_info": null,
         "multi_fun_info": {
-          "voltage": 210.0,
-          "current": 0.785,
-          "power": 90.0,
+          "voltage": 217.0,
+          "current": 0.672,
+          "power": 68.0,
           "reactive_power": 0.0,
-          "pf": 0.54,
+          "pf": 0.46,
           "frequency": 49.0
         },
         "collector": null,
@@ -371,7 +371,7 @@
     },
     "YM00267S0B10": {
       "sn": "YM00267S0B10",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
       "read_time": "2026-12-08T09:26:00+08:00",
       "read_time_text": "12月08日 09:26",
       "raw": {
@@ -447,7 +447,7 @@
     },
     "YM00269Q4B1F": {
       "sn": "YM00269Q4B1F",
-      "fetched_at": "2026-12-09T17:00:48+08:00",
+      "fetched_at": "2026-12-09T18:00:51+08:00",
       "read_time": "2026-12-08T09:25:00+08:00",
       "read_time_text": "12月08日 09:25",
       "raw": {
@@ -523,9 +523,9 @@
     }
   },
   "health": {
-    "last_success_at": "2026-12-09T17:00:48+08:00",
-    "max_read_time": "2026-12-09T16:35:00+08:00",
-    "hours_since_new_read": 0.43,
+    "last_success_at": "2026-12-09T18:00:51+08:00",
+    "max_read_time": "2026-12-09T17:47:00+08:00",
+    "hours_since_new_read": 0.23,
     "success_count": 6,
     "total_count": 6
   }
