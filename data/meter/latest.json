@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:35:49+08:00",
+  "generated_at": "2026-12-12T16:00:45+08:00",
   "source": "client_device_info",
   "devices": {
     "YM01264Q9CEE": {
       "sn": "YM01264Q9CEE",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
-      "read_time": "2026-12-12T15:05:00+08:00",
-      "read_time_text": "12月12日 15:05",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
+      "read_time": "2026-12-12T15:35:00+08:00",
+      "read_time_text": "12月12日 15:35",
       "raw": {
         "id": 10283342,
         "sn": "YM01264Q9CEE",
-        "totalValue": 634.06,
-        "surplusValue": 285.94,
+        "totalValue": 636.15,
+        "surplusValue": 283.85,
         "unitPrice": 0.5,
         "slave_count": null,
         "is_ct": false,
@@ -23,7 +23,7 @@
         "dev_on_icon": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/e5a99a9a-79e3-427d-b644-6cf3d350dbac.png",
         "dev_off_icon": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/2c9927b8-f4ae-455b-bac2-7b1e28cae356.png",
         "name": "空气能2层",
-        "signal_lvl": 20,
+        "signal_lvl": 21,
         "basisPrice": null,
         "pay_enable": true,
         "multi_fun": true,
@@ -34,7 +34,7 @@
         "stateOf": false,
         "ifnError": false,
         "switchStatus": 1,
-        "read_time": "12月12日 15:05",
+        "read_time": "12月12日 15:35",
         "pay_limit": 5.0,
         "dev_type": "YM-M8-BCE-01",
         "dev_name_format": "4G双模三相预付费多功能导轨表",
@@ -56,27 +56,27 @@
         "room_id": null,
         "multi_fun_abc_info": {
           "0": {
-            "power": 4179.0,
-            "reactive_power": 60.0,
+            "power": 4510.0,
+            "reactive_power": 27.0,
             "reactive_total_value": 0.0
           },
           "1": {
-            "voltage": 215.0,
-            "current": 10.452,
+            "voltage": 223.0,
+            "current": 10.383,
             "frequency": 49.0,
-            "pf": 0.76
+            "pf": 0.78
           },
           "2": {
-            "voltage": 218.0,
-            "current": 9.552,
+            "voltage": 217.0,
+            "current": 8.787,
             "frequency": 49.0,
-            "pf": 0.76
+            "pf": 0.77
           },
           "3": {
             "voltage": 210.0,
-            "current": 5.767,
+            "current": 8.106,
             "frequency": 49.0,
-            "pf": 0.69
+            "pf": 0.7
           }
         },
         "multi_fun_info": null,
@@ -106,7 +106,7 @@
     },
     "YM01264Q9CF7": {
       "sn": "YM01264Q9CF7",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
       "read_time": "2026-12-12T15:35:00+08:00",
       "read_time_text": "12月12日 15:35",
       "raw": {
@@ -207,7 +207,7 @@
     },
     "YM03264Q9AFD": {
       "sn": "YM03264Q9AFD",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
       "read_time": "2026-12-12T13:31:00+08:00",
       "read_time_text": "12月12日 13:31",
       "raw": {
@@ -291,7 +291,7 @@
     },
     "YM0A269H38E0": {
       "sn": "YM0A269H38E0",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
       "read_time": "2026-12-12T15:29:00+08:00",
       "read_time_text": "12月12日 15:29",
       "raw": {
@@ -375,7 +375,7 @@
     },
     "YM00267S0B10": {
       "sn": "YM00267S0B10",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
       "read_time": "2026-12-09T19:53:00+08:00",
       "read_time_text": "12月09日 19:53",
       "raw": {
@@ -452,7 +452,7 @@
     },
     "YM00269Q4B1F": {
       "sn": "YM00269Q4B1F",
-      "fetched_at": "2026-12-12T15:35:49+08:00",
+      "fetched_at": "2026-12-12T16:00:45+08:00",
       "read_time": "2026-12-08T09:25:00+08:00",
       "read_time_text": "12月08日 09:25",
       "raw": {
@@ -529,9 +529,9 @@
     }
   },
   "health": {
-    "last_success_at": "2026-12-12T15:35:49+08:00",
+    "last_success_at": "2026-12-12T16:00:45+08:00",
     "max_read_time": "2026-12-12T15:35:00+08:00",
-    "hours_since_new_read": 0.01,
+    "hours_since_new_read": 0.43,
     "success_count": 6,
     "total_count": 6
   }
