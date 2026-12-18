@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T09:00:50+08:00",
+  "generated_at": "2026-12-18T10:01:04+08:00",
   "source": "client_device_info",
   "devices": {
     "YM01264Q9CEE": {
@@ -102,7 +102,9 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     },
     "YM01264Q9CF7": {
       "sn": "YM01264Q9CF7",
@@ -203,7 +205,9 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     },
     "YM03264Q9AFD": {
       "sn": "YM03264Q9AFD",
@@ -287,7 +291,9 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     },
     "YM0A269H38E0": {
       "sn": "YM0A269H38E0",
@@ -371,7 +377,9 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     },
     "YM00267S0B10": {
       "sn": "YM00267S0B10",
@@ -448,7 +456,9 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     },
     "YM00269Q4B1F": {
       "sn": "YM00269Q4B1F",
@@ -525,14 +535,16 @@
         "payee": "陈*鹏(个人)",
         "pay_ver": 1,
         "ad_image": "https://b.iyunmu.com/oss/%E5%9B%BE%E5%BA%8A/020d5c124b51350e428f3076746fa2f0.jpg"
-      }
+      },
+      "last_attempt_fetched_at": "2026-12-18T10:01:04+08:00",
+      "last_error": "URLError: <urlopen error timed out>"
     }
   },
   "health": {
     "last_success_at": "2026-12-18T09:00:50+08:00",
-    "max_read_time": "2026-12-18T08:37:00+08:00",
-    "hours_since_new_read": 0.4,
-    "success_count": 6,
+    "max_read_time": null,
+    "hours_since_new_read": null,
+    "success_count": 0,
     "total_count": 6
   }
 }
