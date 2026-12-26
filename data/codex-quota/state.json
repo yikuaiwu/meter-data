@@ -1,0 +1,62 @@
+{
+  "updatedAt": "2026-12-26 20:58:39",
+  "status": {
+    "weekly": {
+      "usedPercent": 29,
+      "status": "计时中",
+      "resetsAt": 1798858802,
+      "resetsAtLocal": "2027-01-02 11:00:02",
+      "windowDurationMins": 10080
+    },
+    "fiveHour": {
+      "usedPercent": 88,
+      "status": "计时中",
+      "resetsAt": 1798291029,
+      "resetsAtLocal": "2026-12-26 21:17:09",
+      "windowDurationMins": 300
+    },
+    "ordinaryUsageAllowed": true
+  },
+  "plan": {
+    "date": "2026-12-26",
+    "nationalWorkday": false,
+    "todayAllowed": false,
+    "warmupTime": "06:00",
+    "backfillUntil": "10:00",
+    "autoBackfill": true,
+    "syncOk": true
+  },
+  "settings": {
+    "warmup_time": "06:00",
+    "auto_backfill": true,
+    "extra_dates": []
+  },
+  "calendar": {
+    "year": 2027,
+    "source": "国务院办公厅关于2027年部分节假日安排的通知（2026-11-05）",
+    "makeupWorkdays": [
+      "2027-01-31",
+      "2027-02-14",
+      "2027-05-08",
+      "2027-09-26",
+      "2027-10-09"
+    ]
+  },
+  "records": [
+    {
+      "time": "2026-12-26 20:58:39",
+      "kind": "每日预热 T2",
+      "action": "跳过",
+      "normal": null,
+      "reason": "5 小时计时中（已用 88%）",
+      "source": "poll",
+      "before": {
+        "weekly_used": 29,
+        "five_used": 88,
+        "weekly_resets_at": "2027-01-02 11:00:02",
+        "five_resets_at": "2026-12-26 21:17:09"
+      },
+      "after": null
+    }
+  ]
+}
