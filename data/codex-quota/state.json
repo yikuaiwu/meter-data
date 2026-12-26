@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26 21:24:34",
+  "updatedAt": "2026-12-26 21:32:45",
   "status": {
     "weekly": {
-      "usedPercent": 32,
+      "usedPercent": 33,
       "status": "计时中",
       "resetsAt": 1798858802,
       "resetsAtLocal": "2027-01-02 11:00:02",
       "windowDurationMins": 10080
     },
     "fiveHour": {
-      "usedPercent": 6,
+      "usedPercent": 11,
       "status": "计时中",
       "resetsAt": 1798309122,
       "resetsAtLocal": "2026-12-27 02:18:42",
@@ -21,13 +21,13 @@
     "date": "2026-12-26",
     "nationalWorkday": false,
     "todayAllowed": false,
-    "warmupTime": "06:00",
-    "backfillUntil": "10:00",
+    "warmupTime": "05:30",
+    "backfillUntil": "09:30",
     "autoBackfill": true,
     "syncOk": true
   },
   "settings": {
-    "warmup_time": "06:00",
+    "warmup_time": "05:30",
     "auto_backfill": true,
     "extra_dates": []
   },
@@ -40,98 +40,27 @@
       "2027-05-08",
       "2027-09-26",
       "2027-10-09"
+    ],
+    "excludedWeekdays": [
+      "2027-01-01",
+      "2027-02-05",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11",
+      "2027-02-12",
+      "2027-04-05",
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-06-09",
+      "2027-09-15",
+      "2027-10-01",
+      "2027-10-04",
+      "2027-10-05",
+      "2027-10-06",
+      "2027-10-07"
     ]
   },
-  "records": [
-    {
-      "time": "2026-12-26 21:24:34",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "5 小时计时中（已用 6%）",
-      "source": "poll",
-      "before": {
-        "weekly_used": 32,
-        "five_used": 6,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-27 02:18:42"
-      },
-      "after": null
-    },
-    {
-      "time": "2026-12-26 21:15:59",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "非允许日（国家节假日/周末，且未单独指定）",
-      "source": "boot",
-      "before": {
-        "weekly_used": 31,
-        "five_used": 100,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-26 21:17:09"
-      },
-      "after": null
-    },
-    {
-      "time": "2026-12-26 21:04:05",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "5 小时计时中（已用 88%）",
-      "source": "poll",
-      "before": {
-        "weekly_used": 29,
-        "five_used": 88,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-26 21:17:09"
-      },
-      "after": null
-    },
-    {
-      "time": "2026-12-26 21:03:35",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "5 小时计时中（已用 88%）",
-      "source": "poll",
-      "before": {
-        "weekly_used": 29,
-        "five_used": 88,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-26 21:17:09"
-      },
-      "after": null
-    },
-    {
-      "time": "2026-12-26 21:03:21",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "5 小时计时中（已用 88%）",
-      "source": "poll",
-      "before": {
-        "weekly_used": 29,
-        "five_used": 88,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-26 21:17:09"
-      },
-      "after": null
-    },
-    {
-      "time": "2026-12-26 20:58:39",
-      "kind": "每日预热 T2",
-      "action": "跳过",
-      "normal": null,
-      "reason": "5 小时计时中（已用 88%）",
-      "source": "poll",
-      "before": {
-        "weekly_used": 29,
-        "five_used": 88,
-        "weekly_resets_at": "2027-01-02 11:00:02",
-        "five_resets_at": "2026-12-26 21:17:09"
-      },
-      "after": null
-    }
-  ]
+  "records": []
 }
