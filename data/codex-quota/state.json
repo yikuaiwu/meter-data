@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26 21:32:45",
+  "updatedAt": "2026-12-26 21:45:15",
   "status": {
     "weekly": {
-      "usedPercent": 33,
+      "usedPercent": 37,
       "status": "计时中",
       "resetsAt": 1798858802,
       "resetsAtLocal": "2027-01-02 11:00:02",
       "windowDurationMins": 10080
     },
     "fiveHour": {
-      "usedPercent": 11,
+      "usedPercent": 38,
       "status": "计时中",
       "resetsAt": 1798309122,
       "resetsAtLocal": "2026-12-27 02:18:42",
