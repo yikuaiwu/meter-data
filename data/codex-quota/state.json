@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 21:03:21",
+  "updatedAt": "2026-12-26 21:03:35",
   "status": {
     "weekly": {
       "usedPercent": 29,
@@ -21,17 +21,15 @@
     "date": "2026-12-26",
     "nationalWorkday": false,
     "todayAllowed": false,
-    "warmupTime": "07:15",
-    "backfillUntil": "11:15",
+    "warmupTime": "06:00",
+    "backfillUntil": "10:00",
     "autoBackfill": true,
     "syncOk": true
   },
   "settings": {
-    "warmup_time": "07:15",
+    "warmup_time": "06:00",
     "auto_backfill": true,
-    "extra_dates": [
-      "2027-01-02"
-    ]
+    "extra_dates": []
   },
   "calendar": {
     "year": 2027,
@@ -45,6 +43,21 @@
     ]
   },
   "records": [
+    {
+      "time": "2026-12-26 21:03:35",
+      "kind": "每日预热 T2",
+      "action": "跳过",
+      "normal": null,
+      "reason": "5 小时计时中（已用 88%）",
+      "source": "poll",
+      "before": {
+        "weekly_used": 29,
+        "five_used": 88,
+        "weekly_resets_at": "2027-01-02 11:00:02",
+        "five_resets_at": "2026-12-26 21:17:09"
+      },
+      "after": null
+    },
     {
       "time": "2026-12-26 21:03:21",
       "kind": "每日预热 T2",
