@@ -1,7 +1,5 @@
 {
-  "warmup_time": "07:15",
+  "warmup_time": "06:00",
   "auto_backfill": true,
-  "extra_dates": [
-    "2027-01-02"
-  ]
+  "extra_dates": []
 }
