@@ -1,8 +1,8 @@
 {
   "auto_backfill" : true,
   "extra_dates" : [
-    "2026-12-26"
+
   ],
-  "updated_at" : "2026-12-26T13:39:15Z",
+  "updated_at" : "2026-12-26T13:39:16Z",
   "warmup_time" : "05:30"
 }
