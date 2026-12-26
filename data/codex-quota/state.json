@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26 22:01:42",
+  "updatedAt": "2026-12-26 23:28:12",
   "status": {
     "weekly": {
-      "usedPercent": 40,
+      "usedPercent": 47,
       "status": "计时中",
       "resetsAt": 1798858802,
       "resetsAtLocal": "2027-01-02 11:00:02",
       "windowDurationMins": 10080
     },
     "fiveHour": {
-      "usedPercent": 54,
-      "status": "计时中",
+      "usedPercent": 100,
+      "status": "已用满待恢复",
       "resetsAt": 1798309122,
       "resetsAtLocal": "2026-12-27 02:18:42",
       "windowDurationMins": 300
     },
-    "ordinaryUsageAllowed": true
+    "ordinaryUsageAllowed": false
   },
   "plan": {
     "date": "2026-12-26",
